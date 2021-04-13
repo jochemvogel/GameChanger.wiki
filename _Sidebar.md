@@ -10,7 +10,7 @@
 * [Data Lifecycle Diagram](https://github.com/jochemvogel/gamechanger-rtw/wiki)
 * [Data Management](https://github.com/jochemvogel/gamechanger-rtw/wiki)
 
-# ⁉️ Others
+# 🤷🏼‍♂️ Others
 * [API Documentation](https://github.com/jochemvogel/gamechanger-rtw/wiki)
 * [User Testing](https://github.com/jochemvogel/gamechanger-rtw/wiki)
 
