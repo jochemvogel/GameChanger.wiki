@@ -2,7 +2,7 @@
 
 # 💫 Concepts
 * [Primary Concept](https://github.com/jochemvogel/gamechanger-rtw/wiki)
-* [Spike Solution](https://github.com/jochemvogel/gamechanger-rtw/wiki)
+* [Spike Solution](https://github.com/jochemvogel/gamechanger-rtw/wiki/Spike-Solution)
 * [Secondary Concepts](https://github.com/jochemvogel/gamechanger-rtw/wiki/Concepts)
 * [Team Assignment](https://github.com/sjagoori/mad-chatter)
 
