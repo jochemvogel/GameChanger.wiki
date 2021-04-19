@@ -1,4 +1,4 @@
-# Skribbl clone
+# 1). Skribbl clone
 
 ## Omschrijving
 
@@ -18,7 +18,7 @@ Voor de API heb ik nog niet echt een heel goed beeld wat er nodig is. Ik zou kun
 
 Ik weet niet in hoeverre het lastig is om het hele tekenen werkend te krijgen. Het tekenen is 1, maar daarnaast wil je verschillende users hebben, je wilt random woorden genereren, je wilt checken of iemand het juiste woord heeft ingevuld en je wilt (aan de hand van de tijd die gespeeld is) punten toekennen. Dit is een hoop en daarom denk ik eerlijk gezegd dat het niet realistisch is om dit te maken.
 
-# Sociaal medium
+# 2). Sociaal medium
 
 Omschrijving
 
