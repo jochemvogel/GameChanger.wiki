@@ -20,11 +20,11 @@ Ik weet niet in hoeverre het lastig is om het hele tekenen werkend te krijgen. H
 
 # 2). Sociaal medium
 
-Omschrijving
+## Omschrijving
 
 Een sociaal medium heeft niet echt een uitgebreide uitleg nodig. Eerlijk gezegd vermijd ik deze het liefst, maar mocht nou niets lukken, dan is een sociaal medium iets om uiteindelijk nog te doen. Het is niet super spannend, maar alle aspecten komen wel terug.
 
-Socket functionaliteit
+## Socket functionaliteit
 
 Denk hier aan een live feed. De feed wordt automatisch geupdate op het moment dat er een nieuwe post is (van een van jouw vrienden). Daarnaast is het natuurlijk ook mogelijk om een chat te implementeren.
 
