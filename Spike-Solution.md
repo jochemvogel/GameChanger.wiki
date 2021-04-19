@@ -1,5 +1,5 @@
 # What is a Spike Solution?
-A spike solution is a well documented way of testing out a core concept in code. It’s usually a throw-out piece of code to make sure the idea you’ve got will work out.
+A spike solution is a well documented way of testing out a core concept in code. It’s usually a throw-out piece of code to make sure the idea you’ve got, will work out.
 
 # What is my Spike Solution
 
