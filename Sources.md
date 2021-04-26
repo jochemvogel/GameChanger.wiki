@@ -1,0 +1,5 @@
+- Stackoverflow ❤️ ([https://stackoverflow.com/](https://stackoverflow.com/))
+- OpenWeatherAPI Docs ([https://openweathermap.org/](https://openweathermap.org/))
+- Firebase Docs ([https://firebase.google.com/docs/database/web/start](https://firebase.google.com/docs/database/web/start))
+- Notification API Docs ([https://developer.mozilla.org/en-US/docs/Web/API/Notification](https://developer.mozilla.org/en-US/docs/Web/API/Notification))
+- Socket IO Docs ([https://socket.io/](https://socket.io/))
