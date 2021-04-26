@@ -8,6 +8,13 @@
 
 # Socket Events
 
+I divided each event in three sections:
+
+1. **Emit** - This is basically the trigger. The user/admin does something that will emit a message to the server
+2. **On** - This is the listener. When there is an event: do this.
+3. **WSS** - This is the code on the Web Socket Server.
+
+
 ## match-updated
 When a match is updated this event will be fired/emitted. It takes the match (object) as parameter.
 
