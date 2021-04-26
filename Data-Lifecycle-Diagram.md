@@ -1,3 +1,11 @@
+<details>
+
+<summary>Data Lifecycle Diagram</summary>
+
+![Data Lifecycle](https://i.ibb.co/3kgP4T8/data-lifecycle-diagram.png)
+
+</details>
+
 # Socket Events
 
 ## match-updated
@@ -113,5 +121,3 @@ if (typeof newMatchBox !== 'undefined') {
         socket.broadcast.emit("new-match");
     });
 ```
-
-![Data Lifecycle](https://i.ibb.co/3kgP4T8/data-lifecycle-diagram.png)
