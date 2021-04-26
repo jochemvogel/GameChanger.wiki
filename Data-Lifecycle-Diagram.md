@@ -49,6 +49,7 @@ socket.on('match-updated', (match) => {
         match
     );
 }
+```
 
 #### WSS
 ```javascript
