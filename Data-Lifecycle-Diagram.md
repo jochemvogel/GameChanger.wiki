@@ -1,13 +1,11 @@
-![Data Lifecycle](https://i.ibb.co/3kgP4T8/data-lifecycle-diagram.png)
-
 # Socket Events
 
 ## match-updated
 When a match is updated this event will be fired/emitted. It takes the match (object) as parameter.
 
-## Code
+### Code
 
-### Emit
+#### Emit
 ```javascript
 function updateGame(id, team1, team2, score1, score2, finished) {
     const match = {
@@ -23,7 +21,7 @@ function updateGame(id, team1, team2, score1, score2, finished) {
 }
 ```
 
-### On
+#### On
 ```javascript
 socket.on('match-updated', (match) => {
     let subscribedMatchesArr = localStorage.getItem('subscribedMatches');
@@ -44,7 +42,7 @@ socket.on('match-updated', (match) => {
     );
 }
 
-### WSS
+#### WSS
 ```javascript
 socket.on("match-updated", (match) => {
     socket.broadcast.emit("match-updated", match);
@@ -52,12 +50,12 @@ socket.on("match-updated", (match) => {
 ```
 
 
-## chat-message
+### chat-message
 When there is a new chat message this event will be fired/emitted. It takes the userName, chatMessage and the matchId as parameters.
 
-## Code
+### Code
 
-### Emit
+#### Emit
 ```javascript
 if (chatMessage !== '') {
      socket.emit('chat-message', userName, chatMessage, matchId);
@@ -67,7 +65,7 @@ if (chatMessage !== '') {
 }
 ```
 
-### On
+#### On
 ```javascript
 socket.on('chat-message', (name, message, socketMatchId) => {
     const currentMatchId = getMatchId();
@@ -78,19 +76,19 @@ socket.on('chat-message', (name, message, socketMatchId) => {
 });
 ```
 
-### WSS
+#### WSS
 ```javascript
 socket.on("chat-message", (userName, chatMessage, matchId) => {
     socket.broadcast.emit("chat-message", userName, chatMessage, matchId);
 });
 ```
 
-## new-match
+### new-match
 When there is a new match created this event will be fired/emitted. No parameters, just the event.
 
-## Code
+### Code
 
-### Emit (server-side)
+#### Emit (server-side)
 ```javascript
 function postAddMatch(req, res) {
     Match.createMatch(req.body);
@@ -100,7 +98,7 @@ function postAddMatch(req, res) {
     res.redirect('/admin');
 }
 ```
-### On
+#### On
 ```javascript
 if (typeof newMatchBox !== 'undefined') {
     socket.on('new-match', () => {
@@ -109,9 +107,11 @@ if (typeof newMatchBox !== 'undefined') {
 }
 ```
 
-### WSS
+#### WSS
 ```javascript
     socket.on("new-match", () => {
         socket.broadcast.emit("new-match");
     });
 ```
+
+![Data Lifecycle](https://i.ibb.co/3kgP4T8/data-lifecycle-diagram.png)
