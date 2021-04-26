@@ -11,5 +11,5 @@
 
 # 🔍 Review
 * [Overall thoughts](https://github.com/jochemvogel/gamechanger-rtw/wiki)
-* [Sources](https://github.com/jochemvogel/gamechanger-rtw/wiki)
+* [Sources](https://github.com/jochemvogel/gamechanger-rtw/wiki/Sources)
 
