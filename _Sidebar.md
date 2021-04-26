@@ -7,7 +7,7 @@
 
 # 🎨 Visualisations
 * [Data Lifecycle Diagram](https://github.com/jochemvogel/gamechanger-rtw/wiki)
-* [Data Management](https://github.com/jochemvogel/gamechanger-rtw/wiki)
+* [Data Management](https://github.com/jochemvogel/gamechanger-rtw/wiki/Data-management)
 
 # 🤷🏼‍♂️ Others
 * [API Documentation](https://github.com/jochemvogel/gamechanger-rtw/wiki)
